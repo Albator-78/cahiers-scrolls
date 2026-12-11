@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Qui se permet de dire Nègre ? — Tibodau Arnalé</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: Georgia, "Times New Roman", serif;
+      background-color: #faf7f5;
+      color: #1c1917;
+      min-height: 100dvh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 24px 16px;
+    }
+    .showcase {
+      max-width: 880px;
+      width: 100%;
+      background: #ffffff;
+      border-radius: 8px;
+      box-shadow: 0 10px 30px rgba(28, 25, 23, 0.08);
+      display: grid;
+      grid-template-columns: 1fr 1.35fr;
+      gap: 36px;
+      padding: 36px;
+      align-items: center;
+    }
+    .cover-link {
+      display: block;
+      position: relative;
+      text-decoration: none;
+      border-radius: 4px;
+      overflow: hidden;
+      box-shadow: 0 12px 24px rgba(0, 0, 0, 0.18);
+      transition: transform 0.25s ease, box-shadow 0.25s ease;
+    }
+    .cover-link:hover {
+      transform: translateY(-4px) scale(1.01);
+      box-shadow: 0 18px 32px rgba(124, 45, 18, 0.25);
+    }
+    .cover-link img {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+    .cover-badge {
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      background: rgba(124, 45, 18, 0.92);
+      color: #fff;
+      text-align: center;
+      padding: 10px;
+      font-size: 0.9rem;
+      letter-spacing: 0.04em;
+    }
+    .details .author {
+      text-transform: uppercase;
+      letter-spacing: 0.14em;
+      font-size: 0.85rem;
+      color: #7c2d12;
+      margin-bottom: 8px;
+    }
+    .details h1 {
+      font-size: 1.85rem;
+      line-height: 1.2;
+      margin-bottom: 8px;
+      color: #1c1917;
+    }
+    .details .subtitle {
+      font-style: italic;
+      font-size: 1.05rem;
+      color: #44403c;
+      margin-bottom: 6px;
+    }
+    .details .sub-subtitle {
+      font-size: 0.95rem;
+      color: #7c2d12;
+      margin-bottom: 20px;
+      padding-bottom: 16px;
+      border-bottom: 1px solid #e7e5e4;
+    }
+    .details .synopsis {
+      font-size: 0.96rem;
+      line-height: 1.65;
+      color: #292524;
+      margin-bottom: 24px;
+      text-align: justify;
+    }
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    .btn-primary {
+      display: inline-block;
+      background-color: #7c2d12;
+      color: #ffffff;
+      text-decoration: none;
+      padding: 12px 24px;
+      border-radius: 4px;
+      font-size: 0.95rem;
+      transition: background-color 0.2s;
+    }
+    .btn-primary:hover {
+      background-color: #9a3412;
+    }
+    .btn-secondary {
+      display: inline-block;
+      border: 1px solid #d6d3d1;
+      color: #44403c;
+      text-decoration: none;
+      padding: 12px 18px;
+      border-radius: 4px;
+      font-size: 0.9rem;
+      transition: border-color 0.2s, color 0.2s;
+    }
+    .btn-secondary:hover {
+      border-color: #7c2d12;
+      color: #7c2d12;
+    }
+    @media (max-width: 720px) {
+      .showcase {
+        grid-template-columns: 1fr;
+        padding: 24px;
+        gap: 24px;
+      }
+      .cover-link {
+        max-width: 280px;
+        margin: 0 auto;
+      }
+      .details h1 {
+        font-size: 1.5rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <main class="showcase">
+    <!-- Image cliquable renvoyant vers le lecteur -->
+    <a href="./lecteur.html" class="cover-link" title="Ouvrir le livre dans le lecteur">
+      <img src="./couverture.jpg" alt="Couverture : Qui se permet de dire Nègre ? — Tibodau Arnalé">
+      <span class="cover-badge">Cliquer pour ouvrir le livre</span>
+    </a>
+
+    <div class="details">
+      <p class="author">Tibodau Arnalé</p>
+      <h1>Qui se permet de dire Nègre ?</h1>
+      <p class="subtitle">Des salons des femmes à l’anthropologie des archétypes</p>
+      <p class="sub-subtitle">Généalogie d’une confiscation</p>
+
+      <p class="synopsis">
+        L’histoire officielle de la Négritude repose sur une double mécanique d’effacement et de confiscation : en amont, l’occultation du salon de Clamart des sœurs Nardal et de <em>La Revue du monde noir</em> ; en aval, la tutelle philosophique d’<em>Orphée noir</em>. Cet essai déconstruit la fabrique du canon et des archétypes pour restituer aux voix effacées la pleine souveraineté de leur énonciation.
+      </p>
+
+      <div class="actions">
+        <a href="./lecteur.html" class="btn-primary">Lire en ligne</a>
+        <a href="./qui_se_permet_de_dire_negre.epub" download class="btn-secondary">Télécharger l’EPUB</a>
+      </div>
+    </div>
+  </main>
+
+</body>
+</html>
